@@ -1,0 +1,91 @@
+.section {
+  padding: 6rem 0;
+}
+
+.sectionTitle {
+  font-size: 2.5rem;
+  margin-bottom: 0.5rem;
+  color: var(--accent-cyan);
+}
+
+.subtitle {
+  font-family: 'Share Tech Mono', monospace;
+  color: var(--text-secondary);
+  font-size: 1.1rem;
+  margin-bottom: 3rem;
+  letter-spacing: 2px;
+  border-bottom: 1px solid var(--border);
+  padding-bottom: 1rem;
+  display: inline-block;
+}
+
+.newsGrid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+  gap: 2.5rem;
+}
+
+.newsCard {
+  background: rgba(0, 0, 0, 0.4);
+  border-left: 2px solid var(--border);
+  padding: 2rem;
+  transition: all 0.3s ease;
+  position: relative;
+}
+
+.newsCard:hover {
+  border-left-color: var(--accent-cyan);
+  background: linear-gradient(90deg, rgba(0, 243, 255, 0.05), transparent);
+}
+
+.date {
+  display: inline-block;
+  font-family: 'Share Tech Mono', monospace;
+  color: var(--accent-cyan);
+  font-size: 0.8rem;
+  margin-bottom: 1rem;
+  border: 1px solid var(--accent-cyan);
+  padding: 0.2rem 0.6rem;
+}
+
+.newsTitle {
+  font-family: 'Orbitron', sans-serif;
+  font-size: 1.3rem;
+  margin-bottom: 1rem;
+  color: var(--text-highlight);
+  line-height: 1.4;
+}
+
+.newsContent {
+  color: var(--text-secondary);
+  line-height: 1.7;
+  font-size: 0.95rem;
+  border-left: 1px solid rgba(255, 255, 255, 0.1);
+  padding-left: 1rem;
+}
+
+/* 闪烁的光标效果 */
+.newsCard::after {
+  content: '_';
+  position: absolute;
+  bottom: 2rem;
+  right: 2rem;
+  color: var(--accent-cyan);
+  animation: blink 1s infinite;
+  opacity: 0;
+}
+
+.newsCard:hover::after {
+  opacity: 1;
+}
+
+@keyframes blink {
+  0%, 100% { opacity: 1; }
+  50% { opacity: 0; }
+}
+
+@media (max-width: 768px) {
+  .newsGrid {
+    grid-template-columns: 1fr;
+  }
+}

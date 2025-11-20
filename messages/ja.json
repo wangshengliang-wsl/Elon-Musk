@@ -1,0 +1,166 @@
+{
+  "header": {
+    "title": "イーロン・リーヴ・マスク",
+    "subtitle": "イノベーター · 起業家 · エンジニア",
+    "companies": {
+      "spacex": "SpaceX",
+      "tesla": "Tesla",
+      "x": "X",
+      "xai": "xAI",
+      "neuralink": "Neuralink"
+    }
+  },
+  "nav": {
+    "english": "English",
+    "chinese": "中文",
+    "japanese": "日本語"
+  },
+  "basicInfo": {
+    "title": "基本情報",
+    "fullName": "氏名",
+    "fullNameValue": "イーロン・リーヴ・マスク",
+    "birthDate": "生年月日",
+    "birthDateValue": "1971年6月28日（54歳）",
+    "nationality": "国籍",
+    "nationalityValue": "南アフリカ → カナダ（1989）→ アメリカ（2002）",
+    "achievement": "主な功績",
+    "achievementValue": "TIME 2021年パーソン・オブ・ザ・イヤー"
+  },
+  "education": {
+    "title": "学歴",
+    "period1": "1990 – 1992",
+    "school1": "カナダ・クイーンズ大学",
+    "degree1": "学部（2年後に転校）",
+    "period2": "1992 – 1995",
+    "school2": "ペンシルベニア大学",
+    "degree2": "経済学学士（ウォートン校）& 物理学学士",
+    "period3": "1995",
+    "school3": "スタンフォード大学",
+    "degree3": "応用物理学博士課程（2日後に中退し起業）"
+  },
+  "career": {
+    "title": "起業 / キャリア",
+    "zip2": {
+      "period": "1995 – 1999",
+      "company": "Zip2",
+      "position": "共同創業者 & CTO",
+      "achievement1": "1999年にCompaqが3億700万ドルで買収",
+      "achievement2": "マスクは2200万ドルを獲得"
+    },
+    "paypal": {
+      "period": "1999 – 2002",
+      "company": "X.com / PayPal",
+      "position": "創業者、CEO",
+      "achievement1": "2002年にPayPalがeBayに15億ドルで買収",
+      "achievement2": "マスクは1億6500万ドルを獲得"
+    },
+    "spacex": {
+      "period": "2002 – 現在",
+      "company": "SpaceX",
+      "position": "創業者、CEO & チーフエンジニア",
+      "achievement1": "2008年にFalcon 1が軌道到達に成功",
+      "achievement2": "2020年にCrew Dragonが初の有人飛行",
+      "achievement3": "2025年にStarshipの9回目の試験飛行が宇宙に到達後に分解、完全再利用を目指して開発中"
+    },
+    "tesla": {
+      "period": "2004 – 現在",
+      "company": "Tesla",
+      "position": "初期投資家 → 会長 → CEO/製品アーキテクト",
+      "achievement1": "Model S/3/Yなどのベストセラーを主導、時価総額が世界の自動車メーカーで首位に",
+      "achievement2": "2025年にオースティンで初の完全自動運転Model Yをテスト、6月納車予定"
+    },
+    "openai": {
+      "period": "2015 – 2018",
+      "company": "OpenAI",
+      "position": "共同創業者 & 元共同会長",
+      "achievement1": "2018年に取締役会を退任"
+    },
+    "boring": {
+      "period": "2016 – 現在",
+      "company": "Neuralink & The Boring Company",
+      "position": "共同創業者",
+      "achievement1": "Neuralink：ブレイン・コンピューター・インターフェース技術",
+      "achievement2": "The Boring Company：トンネル交通ソリューション"
+    },
+    "twitter": {
+      "period": "2022 – 現在",
+      "company": "X（旧Twitter）",
+      "position": "オーナー、執行会長 & CTO",
+      "achievement1": "2023年にブランド名変更",
+      "achievement2": "2025年に新しいDM機能XChatをテスト"
+    },
+    "xai": {
+      "period": "2023 – 現在",
+      "company": "xAI",
+      "position": "創業者",
+      "achievement1": "2024年に大規模言語モデルGrokをリリース",
+      "achievement2": "2025年に米国政府への拡大により利益相反の議論が発生"
+    }
+  },
+  "achievements": {
+    "title": "マイルストーン",
+    "reusable": {
+      "title": "再利用可能ロケット",
+      "description": "SpaceXの複数回の海上回収、第1段ロケットの回収が日常化"
+    },
+    "starlink": {
+      "title": "Starlink 衛星通信網",
+      "description": "2025年4月時点で6000基以上の衛星を打ち上げ、約4800基が運用中、グローバルな低軌道ブロードバンドを提供"
+    },
+    "ev": {
+      "title": "電気自動車の普及",
+      "description": "Teslaの年間販売台数が180万台を突破、EVを「ニッチ」から「主流」へ"
+    },
+    "fsd": {
+      "title": "完全自動運転",
+      "description": "FSD Beta → Robotaxi/無人運転Model Yが商業検証フェーズに（2025年）"
+    },
+    "ai": {
+      "title": "AI エコシステム",
+      "description": "OpenAI（創業段階）からxAI（Grokとマルチモーダル拡張）まで、生成AIの継続的な展開"
+    },
+    "honors": {
+      "title": "公的栄誉",
+      "description": "2021年TIME誌パーソン・オブ・ザ・イヤーなど、複数のメディアおよび業界賞"
+    }
+  },
+  "skills": {
+    "title": "スキルと専門知識",
+    "skill1": "ロケット設計とシステムエンジニアリング",
+    "skill2": "バッテリー & 電動パワートレインアーキテクチャ",
+    "skill3": "大規模製造とサプライチェーン統合",
+    "skill4": "製品ビジョン主導型リーダーシップ",
+    "skill5": "学際的チーム管理",
+    "skill6": "資本とメディア運営"
+  },
+  "recentNews": {
+    "title": "最近の動向",
+    "subtitle": "2024 – 2025 ハイライト",
+    "starship": {
+      "title": "Starship 宇宙探査",
+      "content": "複数回の高高度試験飛行でデータを収集、2026年に「50%の確率」で火星への貨物ミッションを目標",
+      "date": "2024 – 2025"
+    },
+    "xplatform": {
+      "title": "X プラットフォームのアップグレード",
+      "content": "DMと決済ループに焦点、XChatのベータテストを実施",
+      "date": "2025"
+    },
+    "robotaxi": {
+      "title": "Tesla Robotaxi",
+      "content": "北米のRobotaxiフリートがクローズドテスト中、2025年下半期に最初の商業運用を計画",
+      "date": "2025"
+    },
+    "xaiExpansion": {
+      "title": "xAI 拡大",
+      "content": "Grok AIを政府および企業シナリオに展開、データセキュリティと競争に関する外部の注目",
+      "date": "2025"
+    }
+  },
+  "footer": {
+    "quote": "何かが十分に重要であれば、たとえ確率が不利でもやるべきだ。",
+    "author": "— イーロン・マスク",
+    "copyright": "© 2025 イーロン・マスク履歴書 · デモンストレーション目的のみ"
+  }
+}
+

@@ -1,0 +1,166 @@
+{
+  "header": {
+    "title": "埃隆·里维·马斯克",
+    "subtitle": "创新者 · 企业家 · 工程师",
+    "companies": {
+      "spacex": "SpaceX",
+      "tesla": "Tesla",
+      "x": "X",
+      "xai": "xAI",
+      "neuralink": "Neuralink"
+    }
+  },
+  "nav": {
+    "english": "English",
+    "chinese": "中文",
+    "japanese": "日本語"
+  },
+  "basicInfo": {
+    "title": "基本信息",
+    "fullName": "全名",
+    "fullNameValue": "埃隆·里维·马斯克",
+    "birthDate": "出生日期",
+    "birthDateValue": "1971 年 6 月 28 日（54 岁）",
+    "nationality": "国籍",
+    "nationalityValue": "南非 → 加拿大（1989）→ 美国（2002）",
+    "achievement": "主要成就",
+    "achievementValue": "TIME 2021 年度人物"
+  },
+  "education": {
+    "title": "教育背景",
+    "period1": "1990 – 1992",
+    "school1": "加拿大皇后大学",
+    "degree1": "本科（转学前两年）",
+    "period2": "1992 – 1995",
+    "school2": "宾夕法尼亚大学",
+    "degree2": "经济学 B.Sc.（沃顿商学院）& 物理学 B.Sc.",
+    "period3": "1995",
+    "school3": "斯坦福大学",
+    "degree3": "应用物理博士（录取后两天退学创业）"
+  },
+  "career": {
+    "title": "创业 / 职业经历",
+    "zip2": {
+      "period": "1995 – 1999",
+      "company": "Zip2",
+      "position": "联合创始人 & CTO",
+      "achievement1": "1999 年被 Compaq 以 3.07 亿美元收购",
+      "achievement2": "Musk 套现 2200 万美元"
+    },
+    "paypal": {
+      "period": "1999 – 2002",
+      "company": "X.com / PayPal",
+      "position": "创始人、首席执行官",
+      "achievement1": "2002 年 PayPal 以 15 亿美元被 eBay 收购",
+      "achievement2": "Musk 套现 1.65 亿美元"
+    },
+    "spacex": {
+      "period": "2002 – 今",
+      "company": "SpaceX",
+      "position": "创始人、CEO & 首席工程师",
+      "achievement1": "2008 年 Falcon 1 成功入轨",
+      "achievement2": "2020 年 Crew Dragon 首次载人飞行",
+      "achievement3": "2025 年 Starship 第九次试飞到达太空后失控拆解，仍在攻关完全复用"
+    },
+    "tesla": {
+      "period": "2004 – 今",
+      "company": "Tesla",
+      "position": "早期投资人 → 董事长 → CEO/产品架构师",
+      "achievement1": "带领 Model S/3/Y 等热销，市值一度全球车企首位",
+      "achievement2": "2025 年在奥斯汀测试首批「全无人驾驶」Model Y，计划 6 月交付"
+    },
+    "openai": {
+      "period": "2015 – 2018",
+      "company": "OpenAI",
+      "position": "共同创始人 & 前联合主席",
+      "achievement1": "2018 年退出董事会"
+    },
+    "boring": {
+      "period": "2016 – 今",
+      "company": "Neuralink & The Boring Company",
+      "position": "联合创始人",
+      "achievement1": "Neuralink：脑机接口技术",
+      "achievement2": "The Boring Company：隧道交通解决方案"
+    },
+    "twitter": {
+      "period": "2022 – 今",
+      "company": "X（原 Twitter）",
+      "position": "所有者、执行主席 & CTO",
+      "achievement1": "2023 年品牌更名",
+      "achievement2": "2025 年测试 DM 新功能 XChat"
+    },
+    "xai": {
+      "period": "2023 – 今",
+      "company": "xAI",
+      "position": "创始人",
+      "achievement1": "2024 年推出大模型 Grok",
+      "achievement2": "2025 年因拟向美政府扩张而引发利益冲突讨论"
+    }
+  },
+  "achievements": {
+    "title": "里程碑成就",
+    "reusable": {
+      "title": "可复用火箭",
+      "description": "SpaceX 多次海上回收，一级火箭回收已成常态"
+    },
+    "starlink": {
+      "title": "Starlink 星链",
+      "description": "截至 2025 年 4 月已发射 6000+ 颗卫星，约 4800 颗在轨运行，为全球提供低轨宽带"
+    },
+    "ev": {
+      "title": "电动车普及",
+      "description": "推动 Tesla 年销量突破 180 万辆，把纯电动从「小众」带到「主流」"
+    },
+    "fsd": {
+      "title": "全栈自动驾驶",
+      "description": "FSD Beta → Robotaxi/Driverless Model Y 进入商业验证阶段（2025）"
+    },
+    "ai": {
+      "title": "人工智能生态",
+      "description": "从 OpenAI（创立阶段）到 xAI（Grok 及多模态扩展），持续布局生成式 AI"
+    },
+    "honors": {
+      "title": "公众荣誉",
+      "description": "2021 年《TIME》年度人物等多项媒体与行业奖项"
+    }
+  },
+  "skills": {
+    "title": "技能与专长",
+    "skill1": "火箭总体设计与系统工程",
+    "skill2": "电池 & 电驱动产品架构",
+    "skill3": "大规模制造与供应链整合",
+    "skill4": "产品愿景-驱动式领导",
+    "skill5": "跨学科团队管理",
+    "skill6": "资本与媒体运作"
+  },
+  "recentNews": {
+    "title": "近期动态",
+    "subtitle": "2024 – 2025 快讯",
+    "starship": {
+      "title": "Starship 太空探索",
+      "content": "多次高空试飞获取数据，目标 2026「半数概率」货运火星",
+      "date": "2024 – 2025"
+    },
+    "xplatform": {
+      "title": "X 平台升级",
+      "content": "聚焦私信与支付闭环，推出 XChat 内测",
+      "date": "2025"
+    },
+    "robotaxi": {
+      "title": "Tesla Robotaxi",
+      "content": "北美 Robotaxi 车队进入封闭测试，首批计划 2025 H2 商业运营",
+      "date": "2025"
+    },
+    "xaiExpansion": {
+      "title": "xAI 扩展",
+      "content": "将 Grok AI 推向更多政府与企业场景，外界关注数据安全与竞合",
+      "date": "2025"
+    }
+  },
+  "footer": {
+    "quote": "当某件事足够重要时，即使胜算不大，你也应该去做。",
+    "author": "— 埃隆·马斯克",
+    "copyright": "© 2025 埃隆·马斯克简历 · 仅供展示使用"
+  }
+}
+

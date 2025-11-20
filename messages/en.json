@@ -1,0 +1,166 @@
+{
+  "header": {
+    "title": "Elon Reeve Musk",
+    "subtitle": "Innovator · Entrepreneur · Engineer",
+    "companies": {
+      "spacex": "SpaceX",
+      "tesla": "Tesla",
+      "x": "X",
+      "xai": "xAI",
+      "neuralink": "Neuralink"
+    }
+  },
+  "nav": {
+    "english": "English",
+    "chinese": "中文",
+    "japanese": "日本語"
+  },
+  "basicInfo": {
+    "title": "Basic Information",
+    "fullName": "Full Name",
+    "fullNameValue": "Elon Reeve Musk",
+    "birthDate": "Date of Birth",
+    "birthDateValue": "June 28, 1971 (54 years old)",
+    "nationality": "Nationality",
+    "nationalityValue": "South Africa → Canada (1989) → USA (2002)",
+    "achievement": "Major Achievement",
+    "achievementValue": "TIME Person of the Year 2021"
+  },
+  "education": {
+    "title": "Education",
+    "period1": "1990 – 1992",
+    "school1": "Queen's University, Canada",
+    "degree1": "Undergraduate (transferred after two years)",
+    "period2": "1992 – 1995",
+    "school2": "University of Pennsylvania",
+    "degree2": "B.Sc. Economics (Wharton) & B.Sc. Physics",
+    "period3": "1995",
+    "school3": "Stanford University",
+    "degree3": "Ph.D. in Applied Physics (dropped out after 2 days to start a business)"
+  },
+  "career": {
+    "title": "Career / Ventures",
+    "zip2": {
+      "period": "1995 – 1999",
+      "company": "Zip2",
+      "position": "Co-founder & CTO",
+      "achievement1": "Acquired by Compaq for $307 million in 1999",
+      "achievement2": "Musk earned $22 million"
+    },
+    "paypal": {
+      "period": "1999 – 2002",
+      "company": "X.com / PayPal",
+      "position": "Founder, CEO",
+      "achievement1": "PayPal acquired by eBay for $1.5 billion in 2002",
+      "achievement2": "Musk earned $165 million"
+    },
+    "spacex": {
+      "period": "2002 – Present",
+      "company": "SpaceX",
+      "position": "Founder, CEO & Chief Engineer",
+      "achievement1": "Falcon 1 successfully reached orbit in 2008",
+      "achievement2": "Crew Dragon first crewed flight in 2020",
+      "achievement3": "Starship 9th test flight reached space before disintegration in 2025, still working on full reusability"
+    },
+    "tesla": {
+      "period": "2004 – Present",
+      "company": "Tesla",
+      "position": "Early Investor → Chairman → CEO/Product Architect",
+      "achievement1": "Led Model S/3/Y to bestseller status, once world's most valuable automaker",
+      "achievement2": "Testing first fully autonomous Model Y in Austin in 2025, planning June delivery"
+    },
+    "openai": {
+      "period": "2015 – 2018",
+      "company": "OpenAI",
+      "position": "Co-founder & Former Co-chairman",
+      "achievement1": "Left the board in 2018"
+    },
+    "boring": {
+      "period": "2016 – Present",
+      "company": "Neuralink & The Boring Company",
+      "position": "Co-founder",
+      "achievement1": "Neuralink: Brain-computer interface technology",
+      "achievement2": "The Boring Company: Tunnel transportation solutions"
+    },
+    "twitter": {
+      "period": "2022 – Present",
+      "company": "X (formerly Twitter)",
+      "position": "Owner, Executive Chairman & CTO",
+      "achievement1": "Rebranded in 2023",
+      "achievement2": "Testing new DM feature XChat in 2025"
+    },
+    "xai": {
+      "period": "2023 – Present",
+      "company": "xAI",
+      "position": "Founder",
+      "achievement1": "Launched large language model Grok in 2024",
+      "achievement2": "Expansion to US government in 2025 raises conflict of interest discussions"
+    }
+  },
+  "achievements": {
+    "title": "Milestone Achievements",
+    "reusable": {
+      "title": "Reusable Rockets",
+      "description": "SpaceX multiple sea recoveries, first-stage rocket recovery now routine"
+    },
+    "starlink": {
+      "title": "Starlink",
+      "description": "As of April 2025, launched 6000+ satellites, ~4800 operational, providing global low-orbit broadband"
+    },
+    "ev": {
+      "title": "Electric Vehicle Adoption",
+      "description": "Tesla annual sales surpass 1.8 million units, taking EVs from 'niche' to 'mainstream'"
+    },
+    "fsd": {
+      "title": "Full Self-Driving",
+      "description": "FSD Beta → Robotaxi/Driverless Model Y entering commercial validation phase (2025)"
+    },
+    "ai": {
+      "title": "AI Ecosystem",
+      "description": "From OpenAI (founding stage) to xAI (Grok and multimodal expansion), continuous generative AI deployment"
+    },
+    "honors": {
+      "title": "Public Honors",
+      "description": "TIME Person of the Year 2021 and multiple media and industry awards"
+    }
+  },
+  "skills": {
+    "title": "Skills & Expertise",
+    "skill1": "Rocket design and systems engineering",
+    "skill2": "Battery & electric powertrain architecture",
+    "skill3": "Large-scale manufacturing and supply chain integration",
+    "skill4": "Product vision-driven leadership",
+    "skill5": "Cross-disciplinary team management",
+    "skill6": "Capital and media operations"
+  },
+  "recentNews": {
+    "title": "Recent Updates",
+    "subtitle": "2024 – 2025 Highlights",
+    "starship": {
+      "title": "Starship Space Exploration",
+      "content": "Multiple high-altitude test flights collecting data, target 2026 '50% probability' cargo mission to Mars",
+      "date": "2024 – 2025"
+    },
+    "xplatform": {
+      "title": "X Platform Upgrade",
+      "content": "Focus on DM and payment loop, XChat beta testing",
+      "date": "2025"
+    },
+    "robotaxi": {
+      "title": "Tesla Robotaxi",
+      "content": "North American Robotaxi fleet in closed testing, first batch planned for H2 2025 commercial operation",
+      "date": "2025"
+    },
+    "xaiExpansion": {
+      "title": "xAI Expansion",
+      "content": "Pushing Grok AI to more government and enterprise scenarios, external focus on data security and competition",
+      "date": "2025"
+    }
+  },
+  "footer": {
+    "quote": "When something is important enough, you do it even if the odds are not in your favor.",
+    "author": "— Elon Musk",
+    "copyright": "© 2025 Elon Musk Resume · For demonstration purposes only"
+  }
+}
+
